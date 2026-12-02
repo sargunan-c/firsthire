@@ -41,6 +41,16 @@ function AppShell() {
               <Route path="/saved" element={<SavedJobsPage />} />
             </Routes>
           </Suspense>
+
+          <footer className="border-t border-slate-200 bg-white px-4 py-3 pb-20 text-right text-xs text-slate-500 sm:px-6 lg:pb-3">
+            Built by <span className="font-medium text-navy-900">Sargunan C</span> · © 2026 ·{' '}
+            <a
+              href="mailto:csargunan04@gmail.com"
+              className="font-medium text-brand-600 hover:underline"
+            >
+              csargunan04@gmail.com
+            </a>
+          </footer>
         </div>
       </div>
 
