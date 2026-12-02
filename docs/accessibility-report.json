@@ -1,0 +1,13 @@
+{
+  "generatedAt": "2026-12-02T13:25:26.654Z",
+  "discover": {
+    "totalViolations": 1,
+    "criticalOrSerious": 0,
+    "passes": 40
+  },
+  "saved": {
+    "totalViolations": 0,
+    "criticalOrSerious": 0,
+    "passes": 34
+  }
+}

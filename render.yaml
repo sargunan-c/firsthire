@@ -1,0 +1,15 @@
+services:
+  - type: web
+    name: firsthire-ws-backend
+    runtime: node
+    plan: free
+    buildCommand: npm install --omit=dev
+    startCommand: node server/index.js
+    healthCheckPath: /health
+    envVars:
+      - key: CORS_ORIGIN
+        sync: false
+      - key: JOB_BROADCAST_MIN_MS
+        value: 10000
+      - key: JOB_BROADCAST_MAX_MS
+        value: 18000
